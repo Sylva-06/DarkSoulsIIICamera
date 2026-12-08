@@ -1,7 +1,5 @@
 # Dark Souls III Camera · 黑暗之魂Ⅲ摄影工具
 
-魂3自由相机工具，支持中文界面和游戏内快捷键。
-
 作者：[Sylva-06](https://github.com/Sylva-06) · [MIT License](LICENSE) · [第三方声明与致谢](THIRD-PARTY-NOTICES.md)
 
 ## 功能
