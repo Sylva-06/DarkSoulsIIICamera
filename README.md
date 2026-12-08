@@ -1,4 +1,4 @@
-# Dark Souls III Camera · 黑暗之魂Ⅲ摄影工具
+# Dark Souls III Camera
 
 作者：[Sylva-06](https://github.com/Sylva-06) · [MIT License](LICENSE) · [第三方声明与致谢](THIRD-PARTY-NOTICES.md)
 
@@ -14,7 +14,7 @@
 
 从 [Releases](https://github.com/Sylva-06/DarkSoulsIIICamera/releases/latest) 下载 Windows x64 运行包，完整解压。
 
-1. 启动游戏或模组，进入可操作场景。
+1. 启动游戏（仅离线）或模组，进入可操作场景。
 2. 运行 `DS3CameraClient.exe`，点击“注入相机”。
 3. 回到游戏，按 **Insert** 开启相机。
 
@@ -47,7 +47,7 @@
 
 ## 注意事项
 
-- 已通过 Mod Engine 2 实测；其他相机、UI或时间控制模组可能产生冲突。
+- 已通过 Mod Engine 2 测试；其他相机、UI或时间控制模组可能产生冲突。
 - 竖屏拍摄后，需将图片或视频反向旋转90°。升降始终沿世界竖直方向。
 - 隐藏菜单后仍可操作，使用菜单前请恢复显示。
 - 存档由游戏启动配置决定，测试前请备份；更新程序前请退出游戏。
